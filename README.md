@@ -56,9 +56,10 @@
 │  DOMAIN     Full-Stack Engineering / AI Runtimes / Browser Security      │
 │  ORIGIN     Sasaram, Bihar  ->  builds things that ship                  │
 ├──────────────────────────────────────────────────────────────────────────┤
-│  CURRENTLY  EDITH      event-driven personal AI runtime                  │
-│             Promptray  prompt-injection sentry for agentic browsers      │
-│             SuppSync   AI supplement tracker PWA, 60+ features           │
+│  CURRENTLY  Deceptra AI  multimodal deepfake + phishing forensics        │
+│             AqarFlow     real estate ERP + CRM + property portal         │
+│             EDITH        event-driven personal AI runtime                │
+│             Promptray    prompt-injection sentry for agentic browsers    │
 ├──────────────────────────────────────────────────────────────────────────┤
 │  MOTTO      Build. Break. Rebuild. Repeat.                               │
 └──────────────────────────────────────────────────────────────────────────┘
@@ -98,13 +99,14 @@
 
 | Build | What it is | State |
 |:--|:--|:--|
-| **EDITH** | Event-driven personal AI runtime, modular by design | In development |
-| **Promptray** | Chrome extension hunting indirect prompt injection | Phase 3 complete |
-| **SuppSync** | AI supplement tracker PWA, 60+ features | Live |
+| **[Deceptra AI](https://github.com/DiwakerPandey21/Deceptra-AI)** | Multimodal deepfake, voice clone and phishing forensics | Newest build |
+| **[AqarFlow](https://github.com/DiwakerPandey21/AqarFlow)** | Real estate ERP + CRM + property portal | [Live](https://aqar-flow-topaz.vercel.app) |
+| **EDITH** | Event-driven personal AI runtime, modular by design | In development · private |
+| **[Promptray](https://github.com/DiwakerPandey21/Promptray)** | Chrome extension hunting indirect prompt injection | v1.0 complete |
 
-Currently deep in **agentic-browser security** — the attack surface where a
-web page can talk directly to someone's AI assistant. Promptray is my answer
-to it. EDITH is the other half: a runtime I actually control.
+Currently deep in **AI trust and security**. Promptray catches web pages that try
+to talk to your AI assistant, Deceptra AI questions the media and messages that
+reach you, and EDITH is the runtime I actually control.
 
 </details>
 
@@ -123,6 +125,7 @@ to it. EDITH is the other half: a runtime I actually control.
 │  STRONGEST   React + Next.js + Node + Supabase + LLM integration         │
 │  ALSO GOOD   Chrome extensions, MV3 internals, web app security          │
 │  EXPERIENCE  Backend intern @ Unified Mentor (May-Aug 2026)              │
+│              VIRELEO Internship Program  ::  built AqarFlow              │
 │              Freelance web audits + QA reporting for clients             │
 │  PROOF       7+ live deployments  ::  26 public repositories             │
 ├──────────────────────────────────────────────────────────────────────────┤
@@ -209,7 +212,9 @@ flowchart LR
     A --> A2["SuppSync<br/>Gemini-powered PWA"]
 
     S --> S1["Promptray<br/>prompt-injection sentry"]
+    S --> S2["Deceptra AI<br/>deepfake + phishing forensics"]
 
+    F --> F0["AqarFlow<br/>real estate ERP + CRM"]
     F --> F1["EventEzy<br/>campus attendance ops"]
     F --> F2["GreenThumb<br/>community platform"]
     F --> F3["Dash_ssdp<br/>real-time dashboards"]
@@ -223,7 +228,7 @@ flowchart LR
 
     class D core
     class A,S,F,M branch
-    class A1,A2,S1,F1,F2,F3,M1,M2 leaf
+    class A1,A2,S1,S2,F0,F1,F2,F3,M1,M2 leaf
 ```
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:1C2333,100:FFB300&height=3" />
@@ -242,7 +247,7 @@ flowchart LR
 
 <b>◆ FRAMEWORKS &amp; RUNTIME</b>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,vite&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind,vite,threejs&theme=dark&perline=8" />
 
 <b>◆ DATA &amp; BACKEND</b>
 
@@ -263,7 +268,84 @@ flowchart LR
 <h2 align="center">⟨ SUIT_HANGAR ⟩</h2>
 
 <div align="center">
+
+<sub>◈ latest marks up front ◈ earlier marks in the archive below ◈</sub>
+
+<br/><br/>
+
 <table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🕵️ Deceptra AI
+
+<img src="https://img.shields.io/badge/MULTIMODAL-FORENSICS-00E5FF?style=flat-square&labelColor=05070D" />
+<img src="https://img.shields.io/badge/MARK-NEWEST-E62429?style=flat-square&labelColor=05070D" />
+
+<a href="https://github.com/DiwakerPandey21/Deceptra-AI/blob/main/launch-video/linkedin/deceptra-ai-launch-linkedin.mp4"><img width="100%" src="https://raw.githubusercontent.com/DiwakerPandey21/Deceptra-AI/main/launch-video/linkedin/poster-linkedin.png" alt="Deceptra AI launch film cover" /></a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🏙️ AqarFlow
+
+<img src="https://img.shields.io/badge/NEXT.JS_16-ERP_+_CRM-00E5FF?style=flat-square&labelColor=05070D" />
+<img src="https://img.shields.io/badge/STATUS-LIVE-FFB300?style=flat-square&labelColor=05070D" />
+
+<a href="https://aqar-flow-topaz.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/DiwakerPandey21/AqarFlow/main/docs/screenshots/day4_vellaro_hero.png" alt="AqarFlow landing page" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+```
+┌────────────────────────────────────────┐
+│ MK-IX                     TRUTH ENGINE │
+├────────────────────────────────────────┤
+│ Forensics platform for images, video,  │
+│ cloned voice and phishing messages.    │
+│ Turns doubt into a readable report.    │
+│                                        │
+│ > Gemini analysis in edge functions    │
+│ > C2PA / EXIF / file header checks     │
+│ > scam, BEC + phishing detection       │
+│ > 3D OrangeBot guide, A4 PDF reports   │
+├────────────────────────────────────────┤
+│ React 19 . Supabase . Gemini . 3JS     │
+│ TESTS 9/9 passing                      │
+└────────────────────────────────────────┘
+```
+
+<a href="https://github.com/DiwakerPandey21/Deceptra-AI"><img src="https://img.shields.io/badge/◈_ACCESS_MAINFRAME-05070D?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+<a href="https://github.com/DiwakerPandey21/Deceptra-AI/blob/main/launch-video/linkedin/deceptra-ai-launch-linkedin.mp4"><img src="https://img.shields.io/badge/▶_LAUNCH_FILM-05070D?style=for-the-badge&logo=github&logoColor=FFB300" /></a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+```
+┌────────────────────────────────────────┐
+│ MK-VIII                   PROPERTY OPS │
+├────────────────────────────────────────┤
+│ Public property portal plus an agency  │
+│ workspace, localised for Pakistan:     │
+│ PKR in Lakh/Crore, Marla and Kanal.    │
+│                                        │
+│ > lead Kanban + activity timeline      │
+│ > blocks double-booked site visits     │
+│ > deals, commission, statements        │
+│ > rentals, maintenance, audit logs     │
+├────────────────────────────────────────┤
+│ Next.js 16 . TypeScript . Tailwind     │
+│ PWR ████████████████████          100% │
+└────────────────────────────────────────┘
+```
+
+<a href="https://github.com/DiwakerPandey21/AqarFlow"><img src="https://img.shields.io/badge/◈_ACCESS_MAINFRAME-05070D?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+<a href="https://aqar-flow-topaz.vercel.app"><img src="https://img.shields.io/badge/◉_LIVE_DEMO-05070D?style=for-the-badge&logo=vercel&logoColor=FFB300" /></a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top" align="center">
 
@@ -277,21 +359,20 @@ flowchart LR
 │ MK-VII                      AI RUNTIME │
 ├────────────────────────────────────────┤
 │ Modular, event-driven personal AI      │
-│ runtime. Every capability is a hot-    │
-│ swappable module on a central event    │
-│ bus. EDITH listens, routes, executes.  │
+│ agent in Python: natural language,     │
+│ tools, memory, desktop automation.     │
 │                                        │
-│ > event-bus core, all else subscribes  │
-│ > hot-swappable capability modules     │
-│ > personal automation + LLM reasoning  │
-│ > model-agnostic by design             │
+│ > governed tools: risk levels, limits  │
+│ > layered memory on SQLite             │
+│ > event-driven capability modules      │
+│ > provider-agnostic by design          │
 ├────────────────────────────────────────┤
-│ Python . Event Bus . LLM . Modular     │
+│ Python . Event Bus . SQLite . LLM      │
 │ PWR ████████████░░░░░░░░           60% │
 └────────────────────────────────────────┘
 ```
 
-<a href="https://github.com/DiwakerPandey21/EDITH"><img src="https://img.shields.io/badge/◈_ACCESS_MAINFRAME-05070D?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+<a href="mailto:diwakerp050@gmail.com?subject=EDITH%20access"><img src="https://img.shields.io/badge/◈_CLASSIFIED_·_REQUEST_ACCESS-05070D?style=for-the-badge&logo=gmail&logoColor=E62429" /></a>
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -316,14 +397,25 @@ flowchart LR
 │ > React popup HUD, OWASP LLM01         │
 ├────────────────────────────────────────┤
 │ MV3 . React . TypeScript . AppSec      │
-│ PWR ███████████████░░░░░           75% │
+│ PWR ████████████████████          100% │
 └────────────────────────────────────────┘
 ```
 
-<a href="https://github.com/DiwakerPandey21"><img src="https://img.shields.io/badge/◈_ACCESS_MAINFRAME-05070D?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+<a href="https://github.com/DiwakerPandey21/Promptray"><img src="https://img.shields.io/badge/◈_ACCESS_MAINFRAME-05070D?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
 
 </td>
 </tr>
+</table>
+
+</div>
+
+<details>
+<summary><b><code>&nbsp;&gt;&nbsp;edith --open-archive&nbsp;</code></b> &nbsp;<sub>· MK-0 to MK-V ·</sub></summary>
+
+<br/>
+
+<div align="center">
+<table>
 <tr>
 <td width="50%" valign="top" align="center">
 
@@ -503,6 +595,8 @@ flowchart LR
 </table>
 </div>
 
+</details>
+
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:1C2333,100:FFB300&height=3" />
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
@@ -541,6 +635,8 @@ flowchart LR
 ├──────────────────────────────────────────────────────────────────────────┤
 │  [ UNLOCKED ]  Smart India Hackathon 2025    ::  National Level          │
 │  [ UNLOCKED ]  Security Research             ::  OWASP LLM01 work        │
+│  [ UNLOCKED ]  Multimodal Forensics          ::  Deceptra AI             │
+│  [ UNLOCKED ]  Business Platform Builder     ::  AqarFlow ERP + CRM      │
 │  [ UNLOCKED ]  AI Runtime Architect          ::  EDITH modular core      │
 │  [ UNLOCKED ]  Shipped Full-Stack Operator   ::  7+ live deployments     │
 │  [ UNLOCKED ]  Open Source Contributor       ::  26 public repos         │
